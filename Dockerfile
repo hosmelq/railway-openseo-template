@@ -1,5 +1,5 @@
 ARG CADDY_IMAGE=caddy:2.11.9-alpine@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0
-ARG OPENSEO_IMAGE=ghcr.io/every-app/open-seo-standalone:v0.1.34@sha256:ef710d09b8ef4c7593f634d226a2a3f66815f1614d3caba170a023fe83cc2a69
+ARG OPENSEO_IMAGE=ghcr.io/every-app/open-seo-standalone:v0.1.35@sha256:eba428cc96229b00108b6350076e9a4758052d67571d6dd103dff143e12278af
 FROM ${CADDY_IMAGE} AS caddy
 FROM ${OPENSEO_IMAGE}
 
